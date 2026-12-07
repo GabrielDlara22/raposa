@@ -1,0 +1,14 @@
+{
+  "name": "raposa",
+  "version": "1.0.0",
+  "description": "Personalize o Firefox do seu jeito: cores, abas, barra de endereço, nova aba, desempenho e privacidade, com pré-visualização ao vivo e instalador/removedor para Windows. Zero dependências.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["firefox", "userchrome", "usercontent", "user.js", "theme", "customization", "privacy"]
+}

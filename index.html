@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raposa — personalize o Firefox do seu jeito</title>
+  <meta name="description" content="Monte o visual do seu Firefox com pré-visualização ao vivo (cores, abas, barra de endereço, nova aba, desempenho e privacidade) e baixe um instalador para Windows, com removedor." />
+  <meta name="theme-color" content="#14111f" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="src/ui/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="36" height="36" />
+      <div><strong>Raposa</strong><small>personalize o Firefox do seu jeito</small></div>
+    </div>
+    <nav class="actions">
+      <button class="btn" data-act="presets">🎨 Temas prontos</button>
+      <button class="btn ghost" data-act="import">📂 Importar</button>
+      <button class="btn ghost" data-act="link">🔗 Copiar link</button>
+      <button class="btn ghost" data-act="files">&lt;/&gt; Ver arquivos</button>
+      <button class="btn ghost" data-act="reset">↺ Padrão</button>
+      <button class="btn ghost" data-act="help">❓ Como funciona</button>
+      <button class="btn primary" data-act="download">⬇️ Baixar instalador</button>
+    </nav>
+  </header>
+  <main class="layout">
+    <aside class="panel" id="panel"></aside>
+    <section class="stage">
+      <div class="stage-bar">
+        <span class="muted">Pré-visualização ao vivo · clique nas abas para trocar de página</span>
+        <span class="stage-tools">
+          <label class="mini"><input type="checkbox" id="show-menu" /> mostrar um menu</label>
+          <label class="mini"><input type="checkbox" id="show-focus" /> barra de endereço com foco</label>
+        </span>
+      </div>
+      <div class="preview-wrap"><div id="preview"></div></div>
+      <p class="disclaimer">Projeto independente, sem ligação com a Mozilla. Firefox é marca da Mozilla Foundation. A prévia é uma simulação: o visual real pode variar um pouco conforme a versão do Firefox.</p>
+    </section>
+  </main>
+  <input type="file" id="import-file" accept=".json,application/json" hidden />
+  <div class="toast" id="toast" hidden></div>
+  <script type="module" src="src/ui/app.js"></script>
+</body>
+</html>
